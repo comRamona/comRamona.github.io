@@ -1,6 +1,8 @@
+Ran fetch css/main.css to match list styling
 
+Here is the full updated `index.html`, ready to paste directly into your repo:
 
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +11,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ramona Comanescu</title>
-  <!-- Favicons -- We recommend this site for generating favicons: https://www.favicon-generator.org/ -->
+  <!-- Favicons -->
   <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
   <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
   <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
@@ -19,14 +21,14 @@
   <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
   <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
-  <link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/android-icon-192x192.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <meta name="msapplication-TileColor" content="#ffffff">
   <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
   <meta name="theme-color" content="#ffffff">
-  <!-- Bootstrap CSS files-->
+  <!-- Bootstrap CSS files -->
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
   <!-- jQuery UI CSS (optional) -->
   <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css">
@@ -44,10 +46,8 @@
   <!-- navbar include -->
   <div w3-include-html="navbar.html"></div>
   <div class="spacer-div-3 hidden-xs hidden-xs"></div>
-  <!-- Main content    -->
+  <!-- Main content -->
   <div id="main-container" class="container">
-<!----------------------------------------------------------------------------------------------------- DELETE THIS (BELOW) WHEN EDITING THIS TEMPLATE ---------------------------------------------------------------------------------------------------------------------------->
-    <!----------------------------------------------------------------------------------------------------- DELETE THIS (ABOVE) WHEN EDITING THIS TEMPLATE ---------------------------------------------------------------------------------------------------------------------------->
     <div class="row">
       <div class="col-sm-4">
         <img class="center-block img img-responsive img-thumbnail" src="img/photome.jpg" alt="Image of Ramona Comanescu">
@@ -58,9 +58,7 @@
           <tbody>
             <tr>
               <td style="width:30px"><i class="fas fa-home"></i></td>
-              <td>
-                London
-              </td>
+              <td>London</td>
             </tr>
             <tr>
               <td><i class="fas fa-at"></i></td>
@@ -70,109 +68,135 @@
         </table>
       </div>
       <div class="col-sm-8">
-        <p> I am a Senior Staff Research Engineer at Google DeepMind in London, leading the Frontier Safety Mitigations, withing Gemini Safety, ensuring Gemini models can be launched safety as frontier cyber and CBRN capabilities increase. Previously, I lead safety evaluations, building safe and helpful models, and help launch Gemini models safely.
-       
+        <p>I am a Senior Staff Research Engineer at Google DeepMind in London, where I lead the Frontier Safety Mitigations team within Gemini Safety. We build safeguards for Gemini models to mitigate severe risks in cybersecurity, CBRN and others as frontier capabilities grow. Previously, I led safety evaluations and worked on post-training safety for Gemini launches.</p>
+
         <div id="read-more">
-           <p> Previously, I spent 1.5 years as a Machine Learning Engineer working in Community Integrity at Facebook London, building an ML powered identity verification system.
-        <p>I received my Master of Philosophy (MPhil) in Machine Learning and Machine Intelligence from the University of Cambridge in 2019, being awared a Special Commendation from the Engineering Department for my overall performance. I researched Sum-Product Copula Networks (which combine sum-product networks, a deep probabilistic model with tractable inference, with copulas, a multivariate cumulative distribution function with flexibility for modeling continuous data.)
-          under the supervision of Robert Peharz and Miguel Hernandez Lobato. I received my Bachelor of Engineering (BEng) in Computer Science from The University of Edinburgh in 2018. During my final year at Edinburgh, I researched gender imbalance in academia using topic modeling
-          and data science methods under the supervision of Adam Lopez.
+          <p>Previously, I spent 1.5 years as a Machine Learning Engineer working in Community Integrity at Facebook London, building an ML-powered identity verification system.</p>
+          <p>I received my Master of Philosophy (MPhil) in Machine Learning and Machine Intelligence from the University of Cambridge in 2019, and was awarded a Special Commendation from the Engineering Department for my overall performance. I researched Sum-Product Copula Networks (combining sum-product networks, a deep probabilistic model with tractable inference, with copulas, a multivariate cumulative distribution function for modeling continuous data) under the supervision of Robert Peharz and Miguel Hernandez Lobato. I received my Bachelor of Engineering (BEng) in Computer Science from The University of Edinburgh in 2018. During my final year at Edinburgh, I researched gender imbalance in academia using topic modeling and data science methods under the supervision of Adam Lopez.</p>
           <p class="push-down-2">I am originally from Romania. I moved to the UK in 2014 for university and have since lived in Edinburgh, Cambridge and London. I am a proud dual citizen 🇷🇴🇬🇧.</p>
-         
         </div>
         <!-- .read-more -->
-        <!-- If you don't want a 'read more' section, simple delete the entire span class below -->
         <span class="badge" id="badge-more">more</span>
-        <h3 class="push-down-3"><span>Publications</span></h3>
-        <ul id="publications">
-          Check my most recent publications on <a href = "https://scholar.google.com/citations?user=JKmH6LYAAAAJ&hl=en"> Google Scholar </a>
-           <br>
-            <br> 
+
+        <h3 class="push-down-3"><span>Frontier Safety Reports</span></h3>
+        <p>Contributed to Frontier Safety Mitigations for recent Gemini model launches:</p>
+        <ul id="frontier-safety-reports">
           <li>
-            <a href="https://arxiv.org/pdf/2507.06261">Gemini 2.5: Pushing the frontier with advanced reasoning, multimodality, long context, and next generation agentic capabilities</a>
-              <br> 
-             <span class="publication"><em>Google DeepMind, 2025</em></span>
-            </li>
+            <a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf">Gemini 4 Carbon: Safety &amp; Security Report</a>
+            <br>
+            <span class="publication"><em>Google DeepMind, November 2026</em></span>
+          </li>
           <li>
-            <a href="https://www.pnas.org/doi/full/10.1073/pnas.2319933121">Perceptual interventions ameliorate statistical discrimination in learning agents</a>
-              <br> 
-             <span class="publication"><em>Proceedings of the National Academy of Sciences, 2025</em></span>
-            </li>
+            <a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf">Gemini 4 Neon: Safety &amp; Security Report</a>
+            <br>
+            <span class="publication"><em>Google DeepMind, November 2026</em></span>
+          </li>
           <li>
-            <a href="https://arxiv.org/pdf/2502.19463?">Do LLMs exhibit demographic parity in responses to queries about Human Rights? </a>
-             <br> 
+            <a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf">Gemini 4 Hydrogen: Safety &amp; Security Report</a>
+            <br>
+            <span class="publication"><em>Google DeepMind, November 2026</em></span>
+          </li>
+          <li>
+            <a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf">Gemini 4 Argon: Safety &amp; Security Report</a>
+            <br>
+            <span class="publication"><em>Google DeepMind, October 2026</em></span>
+          </li>
+          <li>
+            <a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_fsf_report.pdf">Gemini 3 Pro: Frontier Safety Framework Report</a>
+            <br>
             <span class="publication"><em>Google DeepMind, 2025</em></span>
           </li>
-           <li>
-            <a href ="https://ojs.aaai.org/index.php/AIES/article/view/31717"> Gaps in the Safety Evaluation of Generative AI</a>
-              <br>
+        </ul>
+
+        <h3 class="push-down-3"><span>Publications</span></h3>
+        <p>Check my most recent publications on <a href="https://scholar.google.com/citations?user=JKmH6LYAAAAJ&hl=en">Google Scholar</a>.</p>
+        <ul id="publications">
+          <li>
+            <a href="https://arxiv.org/abs/2502.19463">Hedging and Non-Affirmation: Quantifying LLM Alignment on Questions of Human Rights</a>
+            <br>
+            <span class="publication"><em>Proceedings of the ACM Conference on Fairness, Accountability, and Transparency (FAccT), 2026</em></span>
+          </li>
+          <li>
+            <a href="https://arxiv.org/abs/2507.06261">Gemini 2.5: Pushing the frontier with advanced reasoning, multimodality, long context, and next generation agentic capabilities</a>
+            <br>
+            <span class="publication"><em>Google DeepMind, 2025</em></span>
+          </li>
+          <li>
+            <a href="https://www.pnas.org/doi/full/10.1073/pnas.2319933121">Perceptual interventions ameliorate statistical discrimination in learning agents</a>
+            <br>
+            <span class="publication"><em>Proceedings of the National Academy of Sciences, 2025</em></span>
+          </li>
+          <li>
+            <a href="https://ojs.aaai.org/index.php/AIES/article/view/31717">Gaps in the Safety Evaluation of Generative AI</a>
+            <br>
             <span class="publication"><em>Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society, 2024</em></span>
           </li>
           <li>
-            <a href ="https://arxiv.org/abs/2404.14068"> Holistic Safety and Responsibility Evaluations of Advanced AI Models</a>
-              <br>
-            <span class="publication"><em>Google DeepMind, UK, 2024</em></span>
-          </li>
-          <li>
-            <a href="https://arxiv.org/abs/2403.05530"> Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context</a>
+            <a href="https://arxiv.org/abs/2404.14068">Holistic Safety and Responsibility Evaluations of Advanced AI Models</a>
             <br>
             <span class="publication"><em>Google DeepMind, UK, 2024</em></span>
           </li>
           <li>
-            <a href="https://arxiv.org/abs/2403.08295"> Gemma: Open Models Based on Gemini Research and Technology</a>
-           <br>
+            <a href="https://arxiv.org/abs/2403.05530">Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context</a>
+            <br>
             <span class="publication"><em>Google DeepMind, UK, 2024</em></span>
           </li>
           <li>
-            <a href="https://arxiv.org/abs/2408.00118"> Gemma 2: Improving Open Language Models at a Practical Size</a>
-           <br>
+            <a href="https://arxiv.org/abs/2403.08295">Gemma: Open Models Based on Gemini Research and Technology</a>
+            <br>
             <span class="publication"><em>Google DeepMind, UK, 2024</em></span>
           </li>
           <li>
-            <a href="https://arxiv.org/abs/2312.11805"> Gemini: a family of highly capable multimodal models</a>
-           <br>
+            <a href="https://arxiv.org/abs/2408.00118">Gemma 2: Improving Open Language Models at a Practical Size</a>
+            <br>
+            <span class="publication"><em>Google DeepMind, UK, 2024</em></span>
+          </li>
+          <li>
+            <a href="https://arxiv.org/abs/2312.11805">Gemini: a family of highly capable multimodal models</a>
+            <br>
             <span class="publication"><em>Google DeepMind, UK, 2023</em></span>
           </li>
           <li>
-            <a href="https://arxiv.org/abs/2305.18269"> Doing the right thing for the right reason: Evaluating artificial moral cognition by probing cost insensitivity</a>
-           <br>
-            <span class="publication"><em>Google DeepMind, UK (NeurIPS 2023 MP2 Workshop Poster) </em></span>
+            <a href="https://arxiv.org/abs/2305.18269">Doing the right thing for the right reason: Evaluating artificial moral cognition by probing cost insensitivity</a>
+            <br>
+            <span class="publication"><em>Google DeepMind, UK (NeurIPS 2023 MP2 Workshop Poster)</em></span>
           </li>
           <li>
-            <a href="https://arxiv.org/abs/2209.14375"> Improving alignment of dialogue agents via targeted human judgements</a>
-           <br>
+            <a href="https://arxiv.org/abs/2209.14375">Improving alignment of dialogue agents via targeted human judgements</a>
+            <br>
             <span class="publication"><em>Google DeepMind, UK, 2022</em></span>
           </li>
           <li>
-            <a href="https://arxiv.org/abs/2211.13746"> Melting Pot 2.0</a>
-           <br>
+            <a href="https://arxiv.org/abs/2211.13746">Melting Pot 2.0</a>
+            <br>
             <span class="publication"><em>Google DeepMind, UK, 2022</em></span>
           </li>
           <li>
-            <a href="https://www.mlmi.eng.cam.ac.uk/files/ramonacomanescu-thesis.pdf"> Sum-Product Copulas</a>
-           <br>
-            <span class="publication"><em>MPhil Thesis, University of Cambridge, UK, 2019 </em></span>
+            <a href="https://www.mlmi.eng.cam.ac.uk/files/ramonacomanescu-thesis.pdf">Sum-Product Copulas</a>
+            <br>
+            <span class="publication"><em>MPhil Thesis, University of Cambridge, UK, 2019</em></span>
           </li>
-                    <li>
-            <a href="https://project-archive.inf.ed.ac.uk/ug4/20181062/ug4_proj.pdf"> Why is AI "a sea of dudes"? Using data science and NLP methods to understand gender imbalance in a scientific community.</a>
-           <br>
+          <li>
+            <a href="https://project-archive.inf.ed.ac.uk/ug4/20181062/ug4_proj.pdf">Why is AI "a sea of dudes"? Using data science and NLP methods to understand gender imbalance in a scientific community.</a>
+            <br>
             <span class="publication"><em>BEng Thesis, The University of Edinburgh, UK, 2018</em></span>
           </li>
-                    <li>
+          <li>
             <a href="https://aclanthology.org/W18-3302.pdf">Recognizing emotions in video using multimodal DNN feature fusion</a>
-           <br>
+            <br>
             <span class="publication"><em>Winner of the Emotion Recognition Track, Proceedings of Grand Challenge and Workshop on Human Multimodal Language (Challenge-HML), 2018</em></span>
           </li>
-                              <li>
+          <li>
             <a href="https://aclanthology.org/W18-3309.pdf">DNN multimodal fusion techniques for predicting video sentiment</a>
-           <br>
+            <br>
             <span class="publication"><em>Proceedings of Grand Challenge and Workshop on Human Multimodal Language (Challenge-HML), 2018</em></span>
           </li>
         </ul>
+
         <h3 class="push-down-3"><span>Education</span></h3>
         <ul id="education">
           <li>
-           MPhil in Machine Learning and Machine Intelligence, 2019<br>
+            MPhil in Machine Learning and Machine Intelligence, 2019<br>
             <span class="university"><em>University of Cambridge</em></span>
           </li>
           <li>
@@ -206,3 +230,4 @@
   </script>
 </body>
 </html>
+```
